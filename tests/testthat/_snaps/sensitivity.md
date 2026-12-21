@@ -19,7 +19,7 @@
         parameter nterms prior likelihood weak_prior strong_data
         <chr>      <int> <dbl>      <dbl> <lgl>      <lgl>      
       1 bSpecies       2 0.001      0.092 TRUE       TRUE       
-      2 sMass          1 0          0.134 TRUE       TRUE       
+      2 sMass          1 0          0.135 TRUE       TRUE       
 
 # sensitivity summarizes by 'term' for JAGS model
 
@@ -32,7 +32,7 @@
         <chr>     <term>      <dbl>      <dbl> <lgl>      <lgl>      
       1 bSpecies  bSpecies[1] 0.001      0.113 TRUE       TRUE       
       2 bSpecies  bSpecies[2] 0          0.092 TRUE       TRUE       
-      3 sMass     sMass       0          0.134 TRUE       TRUE       
+      3 sMass     sMass       0          0.135 TRUE       TRUE       
 
 # sensitivity summarizes by 'all' for Stan model
 
@@ -141,11 +141,11 @@
          parameter term      prior likelihood weak_prior strong_data
          <chr>     <term>    <dbl>      <dbl> <lgl>      <lgl>      
        1 bYear     bYear[1]  0.003      0.05  TRUE       TRUE       
-       2 bYear     bYear[2]  0.002      0.037 TRUE       FALSE      
+       2 bYear     bYear[2]  0.002      0.036 TRUE       FALSE      
        3 bYear     bYear[3]  0.003      0.046 TRUE       FALSE      
        4 bYear     bYear[4]  0.002      0.044 TRUE       FALSE      
        5 bYear     bYear[5]  0.003      0.045 TRUE       FALSE      
-       6 bYear     bYear[6]  0.003      0.054 TRUE       TRUE       
+       6 bYear     bYear[6]  0.003      0.053 TRUE       TRUE       
        7 bYear     bYear[7]  0.003      0.051 TRUE       TRUE       
        8 bYear     bYear[8]  0.003      0.049 TRUE       FALSE      
        9 bYear     bYear[9]  0.002      0.052 TRUE       TRUE       
@@ -185,7 +185,7 @@
         parameter nterms prior likelihood weak_prior strong_data
         <chr>      <int> <dbl>      <dbl> <lgl>      <lgl>      
       1 bSpecies       2 0.003      0.045 TRUE       FALSE      
-      2 bYear          6 0.003      0.037 TRUE       FALSE      
+      2 bYear          6 0.003      0.036 TRUE       FALSE      
       3 bYear          4 0.003      0.05  TRUE       TRUE       
       4 sMass          1 0.001      0.118 TRUE       TRUE       
       5 sYear          1 0.014      0.039 TRUE       FALSE      
@@ -333,5 +333,5 @@
         nterms prior likelihood weak_prior strong_data
          <int> <dbl>      <dbl> <lgl>      <lgl>      
       1      2 0.001      0.092 TRUE       FALSE      
-      2      1 0          0.134 TRUE       TRUE       
+      2      1 0          0.135 TRUE       TRUE       
 
