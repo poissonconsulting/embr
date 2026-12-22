@@ -255,7 +255,7 @@ analysis <- analyse(
   quiet = TRUE,
   beep = FALSE
 )
-#> Warning: 1 of 1500 (0.0%) transitions ended with a divergence.
+#> Warning: 1 of 1500 (0.1%) transitions ended with a divergence.
 #> See https://mc-stan.org/misc/warnings for details.
 #> # A tibble: 1 × 11
 #>       n     K nchains niters nthin   ess  rhat converged perc_divergent
@@ -264,7 +264,7 @@ analysis <- analyse(
 #> # ℹ 2 more variables: perc_max_treedepth <dbl>, ebfmi <dbl>
 
 glance(analysis)
-#> Warning: 1 of 1500 (0.0%) transitions ended with a divergence.
+#> Warning: 1 of 1500 (0.1%) transitions ended with a divergence.
 #> See https://mc-stan.org/misc/warnings for details.
 #> # A tibble: 1 × 11
 #>       n     K nchains niters nthin   ess  rhat converged perc_divergent
